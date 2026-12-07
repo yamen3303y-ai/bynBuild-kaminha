@@ -1,4 +1,4 @@
-name: khamminha
+name: bynbuild_khamminha
 description: Arabic guessing game against a local AI opponent.
 publish_to: "none"
 version: 1.0.0+1
